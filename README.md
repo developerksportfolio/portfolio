@@ -50,3 +50,9 @@ Pushing to `main` automatically deploys the site via GitHub Actions to GitHub Pa
 
 - **Email:** info@developerks.website
 - **Website:** [https://www.developerks.website](https://www.developerks.website)
+
+## Design and styles
+
+All three pages load `css/style.css` for the shared layout, colors, navigation and responsive rules. `css/style.scss` is the matching source (currently plain CSS, which is valid SCSS); keep both files synchronized when editing. `css/portfolio.css` adds the gallery and resource-library layouts. The legacy `css/social.css` is no longer loaded.
+
+Technology categories use native `<details>` elements, so they also work without JavaScript. `js/index.js` filters the resource library and reveals linked resource sections. Gallery images still open with FsLightbox. Local changes are not published until deployment.
